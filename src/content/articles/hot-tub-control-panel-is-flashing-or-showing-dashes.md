@@ -24,6 +24,7 @@ safetyLevel: "electrical"
 relatedArticles:
   - why-is-my-hot-tub-control-panel-not-working
   - why-does-my-hot-tub-keep-turning-off
+  - hot-spring-hot-tub-power-ready-light-blinking
   - sundance-oh-error-code
   - jacuzzi-oh-error-code
   - hot-tub-not-heating
@@ -87,7 +88,7 @@ A flashing Ready indicator on those Limelight controls is documented as a temper
 
 The Limelight lock icon for Spa Lock or Temperature Lock is documented as a non-flashing indicator (Hot Spring Limelight owner's manual). A lock symbol is not the same signal as a flashing Power light.
 
-Recurring high-limit shutdowns after the allowed reset path belong under [Why Does My Hot Tub Keep Turning Off?](/troubleshooting/why-does-my-hot-tub-keep-turning-off).
+For a dedicated walkthrough of Hot Spring’s blue Power and green Ready logo patterns, see [Hot Spring Hot Tub Power or Ready Light Blinking](/troubleshooting/hot-spring-hot-tub-power-ready-light-blinking). Recurring high-limit shutdowns after the allowed reset path belong under [Why Does My Hot Tub Keep Turning Off?](/troubleshooting/why-does-my-hot-tub-keep-turning-off).
 
 ## Jacuzzi consumer guidance on dashes
 

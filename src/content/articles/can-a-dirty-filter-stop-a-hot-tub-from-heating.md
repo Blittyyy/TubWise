@@ -27,6 +27,8 @@ relatedArticles:
   - hot-tub-has-power-but-no-heat
   - how-to-clean-a-hot-tub-filter
   - balboa-hot-tub-dr-dry-error-code
+  - balboa-hfl-lf-error-codes
+  - how-long-should-a-hot-tub-filter-cycle-run
 sources:
   - title: "Fix Your Hot Tub with This Complete Troubleshooting Guide"
     url: "https://www.hotspring.com/blog/fix-your-hot-tub-with-this-complete-troubleshooting-guide"

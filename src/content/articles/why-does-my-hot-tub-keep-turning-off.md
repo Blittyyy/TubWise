@@ -26,6 +26,8 @@ relatedArticles:
   - hot-tub-display-is-blank-but-the-breaker-is-on
   - can-a-dirty-filter-stop-a-hot-tub-from-heating
   - why-is-my-hot-tub-getting-too-hot
+  - why-do-my-hot-tub-jets-keep-turning-off
+  - balboa-ohh-ohs-error-codes
   - hot-tub-not-heating
   - hot-tub-control-panel-is-flashing-or-showing-dashes
 sources:

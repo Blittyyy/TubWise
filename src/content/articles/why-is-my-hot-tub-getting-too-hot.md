@@ -23,6 +23,7 @@ safetyLevel: "electrical"
 relatedArticles:
   - jacuzzi-oh-error-code
   - sundance-oh-error-code
+  - balboa-ohh-ohs-error-codes
   - why-does-my-hot-tub-keep-turning-off
   - hot-tub-not-heating
   - can-a-dirty-filter-stop-a-hot-tub-from-heating

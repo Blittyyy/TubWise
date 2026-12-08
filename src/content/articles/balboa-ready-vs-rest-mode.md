@@ -26,6 +26,7 @@ relatedArticles:
   - why-is-my-hot-tub-not-reaching-the-set-temperature
   - why-does-my-hot-tub-temperature-keep-dropping
   - balboa-hot-tub-pr-code
+  - how-long-should-a-hot-tub-filter-cycle-run
   - why-is-my-hot-tub-taking-so-long-to-heat-up
 sources:
   - title: "Change Heat Settings (TP7 Series)"
@@ -77,7 +78,7 @@ On the TP7 main screen legend, Balboa marks Ready as **R** and Ready-in-Rest as 
 
 ## Why Rest can look like a heating problem
 
-In Rest, the spa is not tasked with holding set temperature continuously. Water can drift cooler between filter cycles even though the heater and sensors are working. That pattern is different from:
+In Rest, the spa is not tasked with holding set temperature continuously. Water can drift cooler between filter cycles even though the heater and sensors are working. Filter-cycle length and whether a second cycle is enabled therefore matter more in Rest; see [How Long Should a Hot Tub Filter Cycle Run?](/maintenance/how-long-should-a-hot-tub-filter-cycle-run). That pattern is different from:
 
 - [Why Does My Hot Tub Heat Only When the Jets Are On?](/troubleshooting/why-does-my-hot-tub-heat-only-when-the-jets-are-on)
 - [Why Is My Hot Tub Not Reaching the Set Temperature?](/troubleshooting/why-is-my-hot-tub-not-reaching-the-set-temperature)

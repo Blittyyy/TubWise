@@ -26,6 +26,7 @@ affiliateDisclosure: false
 safetyLevel: "electrical"
 relatedArticles:
   - balboa-hot-tub-dr-dry-error-code
+  - balboa-hfl-lf-error-codes
   - how-to-tell-if-a-hot-tub-has-an-air-lock
   - hot-tub-not-heating-after-a-refill
   - hot-tub-control-panel-is-flashing-or-showing-dashes

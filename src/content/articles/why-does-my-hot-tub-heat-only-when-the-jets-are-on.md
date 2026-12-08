@@ -25,6 +25,8 @@ relatedArticles:
   - can-a-dirty-filter-stop-a-hot-tub-from-heating
   - why-are-my-hot-tub-jets-weak
   - why-is-my-hot-tub-taking-so-long-to-heat-up
+  - balboa-ready-vs-rest-mode
+  - how-long-should-a-hot-tub-filter-cycle-run
   - why-is-my-hot-tub-not-reaching-the-set-temperature
   - gecko-flo-error-code
   - balboa-ready-vs-rest-mode

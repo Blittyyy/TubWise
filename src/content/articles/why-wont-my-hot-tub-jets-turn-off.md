@@ -24,6 +24,8 @@ relatedArticles:
   - why-is-my-hot-tub-running-freeze-protection
   - why-are-my-hot-tub-buttons-not-responding
   - why-does-my-hot-tub-keep-turning-off
+  - why-do-my-hot-tub-jets-keep-turning-off
+  - how-long-should-a-hot-tub-filter-cycle-run
   - why-does-my-hot-tub-make-noise-when-the-jets-are-on
   - why-is-my-hot-tub-pump-making-noise
 sources:

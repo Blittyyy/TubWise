@@ -27,6 +27,8 @@ affiliateDisclosure: false
 safetyLevel: "electrical"
 relatedArticles:
   - balboa-hot-tub-pr-code
+  - balboa-hfl-lf-error-codes
+  - balboa-ohh-ohs-error-codes
   - how-to-tell-if-a-hot-tub-has-an-air-lock
   - can-a-dirty-filter-stop-a-hot-tub-from-heating
   - hot-tub-not-heating-after-a-refill
@@ -119,5 +121,7 @@ That information helps a technician without encouraging unsafe testing.
 ## What these codes do not prove
 
 A dry-heater message means the control interrupted heater start-up because it did not detect adequate heater water/flow conditions. It does **not** by itself identify a failed element, a bad pack, or a bad sensor. Balboa’s owner-facing flow checks come first; deeper diagnosis belongs to trained service using manufacturer procedures.
+
+If the panel instead shows a low-flow warning family such as HFL/LF or “water flow is low / has failed,” see [Balboa HFL and LF Error Codes](/error-codes/balboa/hfl-lf). Overheat messages such as OHH/OHS are covered in [Balboa OHH and OHS Error Codes](/error-codes/balboa/ohh-ohs).
 
 For broader no-heat symptoms that are not Balboa-specific, see [Hot Tub Not Heating: What to Check First](/troubleshooting/hot-tub-not-heating). More Balboa guides are listed on [Balboa error codes](/error-codes/balboa).

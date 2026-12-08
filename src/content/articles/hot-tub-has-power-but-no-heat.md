@@ -25,6 +25,8 @@ relatedArticles:
   - why-is-my-hot-tub-control-panel-not-working
   - can-a-dirty-filter-stop-a-hot-tub-from-heating
   - how-to-tell-if-a-hot-tub-has-an-air-lock
+  - balboa-hfl-lf-error-codes
+  - hot-spring-hot-tub-power-ready-light-blinking
 sources:
   - title: "Fix Your Hot Tub with This Complete Troubleshooting Guide"
     url: "https://www.hotspring.com/blog/fix-your-hot-tub-with-this-complete-troubleshooting-guide"
